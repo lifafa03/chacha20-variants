@@ -1,0 +1,132 @@
+# ChaCha20 Variants - Git Ignore File
+# Generated for educational cryptanalysis project
+
+## Build Artifacts
+build/
+bin/
+*.o
+*.obj
+*.exe
+*.out
+*.app
+*.dSYM/
+
+## Compiled Static Libraries
+*.a
+*.lib
+
+## Shared Objects
+*.so
+*.so.*
+*.dylib
+*.dll
+
+## Debug Files
+*.pdb
+*.ilk
+*.map
+*.dmp
+
+## IDE and Editor Files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+## Temporary Files
+tmp/
+temp/
+*.tmp
+*.temp
+*.bak
+*.backup
+*.log
+
+## Test Outputs
+test_*.txt
+encrypted_*.txt
+decrypted_*.txt
+keystream_*.bin
+results_*.dat
+
+## Experimental Data
+experiment_output/
+benchmark_results/
+analysis_data/
+attack_logs/
+
+## System Files
+.vagrant/
+*.box
+
+## Package Manager
+node_modules/
+*.tgz
+
+## Python (if any Python scripts are added)
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+
+## Documentation Generated Files (keep source .md files)
+*.pdf
+*.html
+*.docx
+
+## Sensitive Files (just in case)
+*.key
+*.pem
+secret_*
+private_*
+
+## Large Data Files
+*.bin
+*.dat
+*.dump
+*.raw
+
+## Profiling Data
+gmon.out
+*.prof
+*.gprof
+
+## Coverage Reports
+*.gcov
+*.gcda
+*.gcno
+coverage.info
+lcov.info
+
+## Static Analysis
+cppcheck.xml
+scan-build/
+
+## Memory Tools
+valgrind_*.log
+asan_*.log
+msan_*.log
+
+## Backup Files
+*~
+*.orig
+*.rej
+
+## Patch Files
+*.patch
+*.diff
+
+## Core Dumps
+core
+core.*
+vgcore.*
+
+## Output Directories
+output/
+results/
+logs/
